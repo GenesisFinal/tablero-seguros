@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23 13:19:26",
+  "last_updated": "2026-12-24 13:09:55",
   "period_label": "31-03-2026 (9 Meses Acumulados)",
   "comparison_label": "vs. 31-03-2025",
   "ssn_primas_mercado": {
@@ -108421,6 +108421,6 @@
     "resultado_financiero_sobre_primas": 12.8,
     "apalancamiento_patrimonial": 2.45
   },
-  "update_time_human": "23/12/2026 13:19 hs",
+  "update_time_human": "24/12/2026 13:09 hs",
   "audit_status": "VERIFICADO_SSN_OK"
 }
